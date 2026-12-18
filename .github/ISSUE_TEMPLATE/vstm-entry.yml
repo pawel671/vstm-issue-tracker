@@ -1,0 +1,63 @@
+name: Nowy wpis VSTM
+description: Zgłoszenie problemu, błędu merytorycznego, incydentu lub wymagania rozwojowego
+title: "[VSTM-XXX] "
+labels: ["vstm"]
+body:
+  - type: dropdown
+    id: typ_wpisu
+    attributes:
+      label: Typ wpisu
+      options:
+        - Problem wewnętrzny
+        - Zgłoszenie klienta
+        - Incydent urządzenia
+        - Wymaganie rozwojowe
+        - Błąd merytoryczny
+    validations:
+      required: true
+  - type: dropdown
+    id: priorytet
+    attributes:
+      label: Priorytet
+      options:
+        - P0 – krytyczny
+        - P1 – wysoki
+        - P2 – średni
+        - P3 – niski
+        - Do ustalenia
+    validations:
+      required: true
+  - type: dropdown
+    id: warstwa_glowna
+    attributes:
+      label: Warstwa główna
+      options:
+        - Chmura / backend
+        - Portal webowy
+        - Generator raportów
+        - Firmware urządzenia
+        - Sprzęt / kamera
+        - Integracja urządzenie–chmura
+        - Algorytmy / normy
+        - Dane / baza danych
+        - Uprawnienia / audyt
+        - UX / treść
+        - Wspólna / do ustalenia
+    validations:
+      required: true
+  - type: input
+    id: klient
+    attributes:
+      label: Klient / źródło
+      placeholder: "Wewnętrzne lub nazwa klienta"
+  - type: textarea
+    id: opis
+    attributes:
+      label: Opis problemu / objawy
+    validations:
+      required: true
+  - type: input
+    id: powiazane_id
+    attributes:
+      label: Powiązane ID (opcjonalnie)
+      placeholder: "np. VSTM-013"
