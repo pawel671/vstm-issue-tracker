@@ -1,0 +1,74 @@
+{
+  "status": [
+    "Nowy",
+    "Do analizy",
+    "Analiza przyczyny",
+    "Zaplanowany",
+    "W realizacji",
+    "Do testów",
+    "Oczekuje na decyzję",
+    "Wstrzymany",
+    "Zamknięty"
+  ],
+  "priorytet": [
+    "P0 – krytyczny",
+    "P1 – wysoki",
+    "P2 – średni",
+    "P3 – niski",
+    "Do ustalenia"
+  ],
+  "warstwa": [
+    "Chmura / backend",
+    "Portal webowy",
+    "Generator raportów",
+    "Firmware urządzenia",
+    "Sprzęt / kamera",
+    "Integracja urządzenie–chmura",
+    "Algorytmy / normy",
+    "Dane / baza danych",
+    "Uprawnienia / audyt",
+    "UX / treść",
+    "Wspólna / do ustalenia"
+  ],
+  "odpowiedz_klientowi": [
+    "Nie dotyczy",
+    "Tak – rozwiązano",
+    "Tak – obejście tymczasowe",
+    "Tak – bez rozwiązania",
+    "Nie",
+    "Brak informacji"
+  ],
+  "wplyw": [
+    "Integralność danych",
+    "Poprawność obliczeń",
+    "Brak raportu",
+    "Dostępność systemu",
+    "Stabilność urządzenia",
+    "Uprawnienia",
+    "Spójność danych",
+    "Obsługa użytkownika",
+    "Jakość raportu",
+    "Inny"
+  ],
+  "typ_wpisu": [
+    "Problem wewnętrzny",
+    "Zgłoszenie klienta",
+    "Incydent urządzenia",
+    "Wymaganie rozwojowe",
+    "Błąd merytoryczny"
+  ],
+  "decyzja_biznesowa": [
+    "Naprawić",
+    "Wyłączyć funkcję",
+    "Obejście tymczasowe",
+    "Pozostawić bez zmian",
+    "Do wyceny",
+    "Do decyzji"
+  ],
+  "tak_nie": [
+    "Tak",
+    "Nie",
+    "Nie dotyczy",
+    "Do ustalenia"
+  ]
+}
