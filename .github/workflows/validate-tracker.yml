@@ -1,0 +1,24 @@
+name: Validate Tracker
+
+on:
+  pull_request:
+    paths:
+      - "data/tracker.csv"
+      - "data/dictionaries.json"
+      - "scripts/validate.py"
+  push:
+    branches: [main]
+    paths:
+      - "data/tracker.csv"
+      - "data/dictionaries.json"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run validator
+        run: python scripts/validate.py
